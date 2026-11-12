@@ -1,0 +1,38 @@
+seeds,mode,hazard,hits,hit_pct,ci95_low_pct,ci95_high_pct,runs_with_a_fall
+0-19,Off,Crane load,17/20,85.0,64.0,94.8,1
+0-19,Off,Worker with pipe,20/20,100.0,83.9,100.0,0
+0-19,Off,Excavator arm,5/20,25.0,11.2,46.9,0
+0-19,Off,Falling object,14/20,70.0,48.1,85.5,0
+0-19,Filter only,Crane load,12/20,60.0,38.7,78.1,2
+0-19,Filter only,Worker with pipe,20/20,100.0,83.9,100.0,0
+0-19,Filter only,Excavator arm,1/20,5.0,0.9,23.6,0
+0-19,Filter only,Falling object,11/20,55.0,34.2,74.2,0
+0-19,Posture only,Crane load,7/20,35.0,18.1,56.7,12
+0-19,Posture only,Worker with pipe,16/20,80.0,58.4,91.9,0
+0-19,Posture only,Excavator arm,0/20,0.0,0.0,16.1,1
+0-19,Posture only,Falling object,10/20,50.0,29.9,70.1,0
+0-19,Stop and wait,Crane load,3/20,15.0,5.2,36.0,0
+0-19,Stop and wait,Worker with pipe,0/20,0.0,0.0,16.1,0
+0-19,Stop and wait,Excavator arm,5/20,25.0,11.2,46.9,0
+0-19,Stop and wait,Falling object,14/20,70.0,48.1,85.5,0
+0-19,Zone wait,Crane load,0/20,0.0,0.0,16.1,0
+0-19,Zone wait,Worker with pipe,0/20,0.0,0.0,16.1,0
+0-19,Zone wait,Excavator arm,0/20,0.0,0.0,16.1,0
+0-19,Zone wait,Falling object,14/20,70.0,48.1,85.5,0
+0-19,ForeSite,Crane load,2/20,10.0,2.8,30.1,0
+0-19,ForeSite,Worker with pipe,0/20,0.0,0.0,16.1,0
+0-19,ForeSite,Excavator arm,0/20,0.0,0.0,16.1,0
+0-19,ForeSite,Falling object,11/20,55.0,34.2,74.2,0
+20-39,Off,Crane load,19/20,95.0,76.4,99.1,0
+20-39,Off,Worker with pipe,20/20,100.0,83.9,100.0,0
+20-39,Off,Excavator arm,2/20,10.0,2.8,30.1,0
+20-39,Off,Falling object,16/20,80.0,58.4,91.9,0
+20-39,Stop and wait,Crane load,7/20,35.0,18.1,56.7,2
+20-39,Stop and wait,Worker with pipe,1/20,5.0,0.9,23.6,0
+20-39,Stop and wait,Excavator arm,1/20,5.0,0.9,23.6,0
+20-39,Stop and wait,Falling object,16/20,80.0,58.4,91.9,0
+20-39,ForeSite,Crane load,2/20,10.0,2.8,30.1,2
+20-39,ForeSite,Worker with pipe,0/20,0.0,0.0,16.1,0
+20-39,ForeSite,Excavator arm,0/20,0.0,0.0,16.1,0
+20-39,ForeSite,Falling object,13/20,65.0,43.3,81.9,0
+0-19,Zone wait with drop zone,Falling object,0/20,0.0,0.0,16.1,1

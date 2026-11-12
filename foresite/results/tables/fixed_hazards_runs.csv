@@ -1,0 +1,6 @@
+mode,runs,delivered,runs_with_a_fall,blocked,hits,hazard_passes
+ForeSite,20,18,2,0,4,180
+Posture only,20,19,1,0,1,180
+Off,20,20,0,0,175,180
+"ForeSite, strict",20,4,0,16,2,180
+"ForeSite, stance map",20,19,1,0,28,180

@@ -1,0 +1,18 @@
+# Local only, never pushed
+CLAUDE.md
+.claude/
+videos/
+
+# Downloaded third-party code and assets (the README says how to get them)
+third_party/
+assets/
+
+# Python
+__pycache__/
+*.pyc
+
+# Runs in progress, saved states and videos made locally
+*.partial.jsonl
+*.mp4
+*.webm
+MUJOCO_LOG.TXT

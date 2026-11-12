@@ -1,0 +1,23 @@
+panel,setting,mode,hits,hit_pct,ci95_low_pct,ci95_high_pct,runs_with_a_fall,delivered
+position noise,model,Stop and wait,8/60,13.3,6.9,24.2,0,60
+position noise,0 cm,Stop and wait,16/60,26.7,17.1,39.0,0,60
+position noise,3 cm,Stop and wait,16/60,26.7,17.1,39.0,0,60
+position noise,6 cm,Stop and wait,19/60,31.7,21.3,44.2,1,59
+position noise,10 cm,Stop and wait,32/60,53.3,40.9,65.4,0,59
+late hazard data,0 s,Stop and wait,16/60,26.7,17.1,39.0,0,60
+late hazard data,0.5 s,Stop and wait,23/60,38.3,27.1,51.0,0,60
+late hazard data,1 s,Stop and wait,28/60,46.7,34.6,59.1,0,60
+late detection,no limit,Stop and wait,8/60,13.3,6.9,24.2,0,60
+late detection,6 m,Stop and wait,8/60,13.3,6.9,24.2,0,60
+late detection,3 m,Stop and wait,9/60,15.0,8.1,26.1,1,59
+position noise,model,ForeSite,2/60,3.3,0.9,11.4,0,60
+position noise,0 cm,ForeSite,9/60,15.0,8.1,26.1,1,59
+position noise,3 cm,ForeSite,10/60,16.7,9.3,28.0,2,57
+position noise,6 cm,ForeSite,15/60,25.0,15.8,37.2,1,59
+position noise,10 cm,ForeSite,24/60,40.0,28.6,52.6,1,59
+late hazard data,0 s,ForeSite,9/60,15.0,8.1,26.1,1,59
+late hazard data,0.5 s,ForeSite,19/60,31.7,21.3,44.2,0,60
+late hazard data,1 s,ForeSite,21/60,35.0,24.2,47.6,1,59
+late detection,no limit,ForeSite,2/60,3.3,0.9,11.4,0,60
+late detection,6 m,ForeSite,2/60,3.3,0.9,11.4,0,60
+late detection,3 m,ForeSite,4/60,6.7,2.6,15.9,0,60

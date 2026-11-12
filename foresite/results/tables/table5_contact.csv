@@ -1,0 +1,16 @@
+hazard,mode,runs_with_contact,runs,graze,stumble,box_dropped,fall,fall_from_height,peak_force_median_n,risk,numerically_unstable
+Crane load,Off,16,20,5,6,4,1,0,477,1.65,0
+Crane load,Stop and wait,3,20,0,3,0,0,0,835,0.3,0
+Crane load,ForeSite,1,20,1,0,0,0,0,383,0.05,0
+Worker with pipe,Off,20,20,3,10,6,1,0,794,2.25,0
+Worker with pipe,Stop and wait,0,20,0,0,0,0,0,,0.0,0
+Worker with pipe,ForeSite,0,20,0,0,0,0,0,,0.0,0
+Excavator arm,Off,1,20,1,0,0,0,0,190,0.05,0
+Excavator arm,Stop and wait,2,20,1,0,1,0,0,1445,0.2,0
+Excavator arm,ForeSite,0,20,0,0,0,0,0,,0.0,0
+Falling object,Off,15,20,12,0,3,0,0,1418,1.05,4
+Falling object,Stop and wait,15,20,10,0,5,0,0,1296,1.25,4
+Falling object,ForeSite,9,20,6,0,3,0,0,1656,0.75,1
+All four,Off,52,80,21,16,13,2,0,,1.25,4
+All four,Stop and wait,20,80,11,3,6,0,0,,0.44,4
+All four,ForeSite,10,80,7,0,3,0,0,,0.2,1

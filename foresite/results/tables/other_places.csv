@@ -1,0 +1,37 @@
+place,hazard,mode,hits,runs,runs_with_a_fall
+apron,Crane load,Off,10,10,1
+apron,Crane load,ForeSite,2,10,0
+apron,Worker with pipe,Off,10,10,0
+apron,Worker with pipe,ForeSite,0,10,1
+apron,Excavator arm,Off,4,10,0
+apron,Excavator arm,ForeSite,0,10,0
+apron,Falling object,Off,9,10,0
+apron,Falling object,ForeSite,5,10,1
+ramp,Crane load,Off,4,10,3
+ramp,Crane load,ForeSite,2,10,2
+ramp,Worker with pipe,Off,8,10,0
+ramp,Worker with pipe,ForeSite,4,10,2
+ramp,Excavator arm,Off,0,10,0
+ramp,Excavator arm,ForeSite,0,10,0
+ramp,Falling object,Off,3,10,0
+ramp,Falling object,ForeSite,3,10,0
+stairs,Crane load,Off,8,10,0
+stairs,Crane load,ForeSite,1,10,0
+stairs,Falling object,Off,7,10,0
+stairs,Falling object,ForeSite,5,10,1
+wet,Crane load,Off,8,10,2
+wet,Crane load,ForeSite,1,10,1
+wet,Worker with pipe,Off,10,10,0
+wet,Worker with pipe,ForeSite,0,10,0
+wet,Excavator arm,Off,6,10,0
+wet,Excavator arm,ForeSite,3,10,0
+wet,Falling object,Off,8,10,0
+wet,Falling object,ForeSite,6,10,0
+debris,Crane load,Off,9,10,0
+debris,Crane load,ForeSite,1,10,0
+debris,Worker with pipe,Off,10,10,0
+debris,Worker with pipe,ForeSite,0,10,1
+debris,Excavator arm,Off,6,10,0
+debris,Excavator arm,ForeSite,1,10,0
+debris,Falling object,Off,8,10,1
+debris,Falling object,ForeSite,5,10,0

@@ -1,0 +1,10 @@
+id,hazard,hits_off,hits_posture_only,hits_foresite,foresite_gap_mean_cm,foresite_gap_min_cm,foresite_squat_cm,foresite_bend_deg,foresite_twist_deg,foresite_low_s,foresite_speed_loss_pct
+C,sprinkler main on pipe stands,20,0,0,14.6,8.3,25.5,6.8,17.6,3.3,12.0
+D,chain hoist hook block left hanging,20,0,0,16.3,8.6,3.9,11.9,43.1,0.1,8.0
+E,guardrail tube of a rolling scaffold sticking into the corridor,19,0,0,16.9,11.1,8.4,12.3,42.4,0.5,-2.0
+F,conduit drop to a disconnect box,20,0,0,18.5,10.9,24.2,20.2,25.5,2.0,30.0
+G,pallet hanging from a monorail chain hoist,20,0,0,19.3,10.2,26.9,17.7,27.0,5.0,29.0
+H,duct section held on a duct lift during installation,20,0,1,10.3,-2.5,26.1,18.6,26.9,5.1,4.0
+I,steel beam on two jack stands,20,0,0,13.6,2.8,26.4,17.5,25.9,4.1,4.0
+J,rolling scaffold cross brace,20,0,1,18.8,-0.8,24.7,15.6,22.1,2.6,8.0
+N,crane load being landed at the staging area,16,1,2,19.5,-2.7,23.5,15.4,23.2,2.6,17.0

@@ -1,0 +1,40 @@
+paper_section,result,value,table
+5.2,walking with the 4.1 kg box: runs crossed,59/60,walking
+5.2,"evasion chart, 4.1 kg box, stopped: trials with a fall",0/150,table3_evasion_chart
+5.2,"evasion chart, 4.1 kg box, walking: trials with a fall",13/150,table3_evasion_chart
+5.2,"evasion chart, 2.0 kg box, stopped: trials with a fall",2/150,table3_evasion_chart
+5.2,"evasion chart, 2.0 kg box, walking: trials with a fall",4/150,table3_evasion_chart
+5.2,"evasion chart, 0.0 kg box, stopped: trials with a fall",0/150,table3_evasion_chart
+5.2,"evasion chart, 0.0 kg box, walking: trials with a fall",4/150,table3_evasion_chart
+5.3,"fixed-hazard test, ForeSite: hazard passes cleared",176/180,tableA2_fixed_hazards
+5.3,"fixed-hazard test, ForeSite: delivered",18/20,fixed_hazards_runs
+5.4,"crane load, worker and arm, seeds 0-39, Off: runs with a hit",83/120,table4_moving_hazards
+5.4,"crane load, worker and arm, seeds 0-39, Stop and wait: runs with a hit",17/120,table4_moving_hazards
+5.4,"crane load, worker and arm, seeds 0-39, ForeSite: runs with a hit",4/120,table4_moving_hazards
+5.4,"trip time, Stop and wait minus ForeSite, seeds 0-19 (s), paired t-test p","0.55, p = 0.002",table4_moving_hazards
+5.4,"trip time, Zone wait minus ForeSite, seeds 0-19 (s), paired t-test p","4.17, p = 3.2e-09",table4_moving_hazards
+4.5,"moving-hazard test, ForeSite: runs whose smallest body gap is below 10 cm",22/80,table4_moving_hazards
+5.4,"falling object, zone wait with a drop zone: runs with a hit",0/20,fig09_hits_by_hazard
+5.5,"contact, Off: runs that end in harm",31/80,table5_contact
+5.5,"contact, Stop and wait: runs that end in harm",9/80,table5_contact
+5.5,"contact, ForeSite: runs that end in harm",3/80,table5_contact
+5.5,"contact, harm with stop and wait against ForeSite: McNemar p",0.070,table5_contact
+5.5,runs with a geometric hit (contact off) that end as a graze or without contact (contact on),49/91,table5_contact
+5.5,runs without a geometric hit (contact off) that end in harm (contact on),1,table5_contact
+5.5,"contact, Off: runs that end in harm, counting numerically unstable runs as harm",35,table5_contact
+5.5,"contact, Stop and wait: runs that end in harm, counting numerically unstable runs as harm",11,table5_contact
+5.5,"contact, ForeSite: runs that end in harm, counting numerically unstable runs as harm",4,table5_contact
+5.5,floors that also stop the box and the falling object: runs whose outcome changes,3/240,table5_contact
+5.5,"dropped boxes that come to rest within 10 s, of them on the walkway","21 of 24, 15",harm
+6,"planning step with a hazard in view (ms): median, max","26.2, 121.2",planner_timing
+6,"safety filter step (ms): median, max","0.79, 17.11",planner_timing
+5.7,"other places, crane, worker and arm, Off: runs with a hit",93/130,other_places
+5.7,"other places, crane, worker and arm, ForeSite: runs with a hit",15/130,other_places
+5.7,"other places, Off: runs with a fall",7/180,other_places
+5.7,"other places, ForeSite: runs with a fall",9/180,other_places
+5.4,"worker runs, seeds 0-39, Stop and wait: smallest gap to the worker's body (m); runs standing in the worker's path ahead of it",-0.03; 12/40,logs
+5.4,"worker runs, seeds 0-39, ForeSite: smallest gap to the worker's body (m); runs standing in the worker's path ahead of it",+0.13; 11/40,logs
+5.4,"worker runs, seeds 0-39, Zone wait: smallest gap to the worker's body (m); runs standing in the worker's path ahead of it",-0.03; 12/40,logs
+4.5,safety filter needed its slack: runs; filter steps,37/80; 1051/69541,logs
+5.6,"ForeSite runs with a fall over the fixed-hazard, moving-hazard (both seed sets) and full-route tests",5/200,
+5.4,"no avoidance, moving-hazard test, both seed sets: runs with a fall",1/160,table4_moving_hazards

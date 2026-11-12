@@ -1,0 +1,143 @@
+{
+ "_about": "Surface rules from the posture tracking tests (python -m foresite.experiments.posture_tests surface_rules): pelvis height 0.55 m and waist pitch 0.3 rad held 2 s, 4.1 kg box, 10 trials per surface and mode. Errors in m and rad, settle times in s.",
+ "rules": {
+  "stop_and_duck": "tested trials without a fall >= 9 and >= 90 %, mean height error <= 0.03 m",
+  "duck_while_walking": "tested trials without a fall >= 9 and >= 90 %, mean height error <= 0.05 m"
+ },
+ "default_for_unknown_surface": {
+  "stop_and_duck": false,
+  "duck_while_walking": false
+ },
+ "walking_note": "While walking, RPL reaches only about half of a waist pitch command (0.3 rad commanded, about 0.15 rad reached) and holds the pelvis about 2 cm above the commanded height. In stance it tracks both closely (pitch error about 0.03 rad, height error under 1 cm).",
+ "surfaces": {
+  "flat": {
+   "applies_to": "flat deck, concrete slab, compacted dirt, raised deck, MEP corridor, staging area",
+   "stop_and_duck": true,
+   "stop_and_duck_evidence": {
+    "trials": 10,
+    "tested": 10,
+    "no_fall": 10,
+    "mean_height_error": 0.0076,
+    "mean_pitch_error": 0.0231,
+    "mean_settle_time": 0.82,
+    "settled": "10/10"
+   },
+   "duck_while_walking": true,
+   "duck_while_walking_evidence": {
+    "trials": 10,
+    "tested": 10,
+    "no_fall": 10,
+    "mean_height_error": 0.0282,
+    "mean_pitch_error": 0.1507,
+    "mean_settle_time": null,
+    "settled": "0/10"
+   }
+  },
+  "ramp": {
+   "applies_to": "ramp top landing (flat part at the top of the ramp)",
+   "stop_and_duck": true,
+   "stop_and_duck_evidence": {
+    "trials": 10,
+    "tested": 10,
+    "no_fall": 10,
+    "mean_height_error": 0.0049,
+    "mean_pitch_error": 0.0301,
+    "mean_settle_time": 0.83,
+    "settled": "10/10"
+   },
+   "duck_while_walking": true,
+   "duck_while_walking_evidence": {
+    "trials": 10,
+    "tested": 10,
+    "no_fall": 10,
+    "mean_height_error": 0.0258,
+    "mean_pitch_error": 0.1435,
+    "mean_settle_time": null,
+    "settled": "0/10"
+   }
+  },
+  "stairs": {
+   "applies_to": "stair landing (flat part between the up and down flights)",
+   "stop_and_duck": true,
+   "stop_and_duck_evidence": {
+    "trials": 11,
+    "tested": 10,
+    "no_fall": 10,
+    "mean_height_error": 0.0046,
+    "mean_pitch_error": 0.0296,
+    "mean_settle_time": 0.67,
+    "settled": "10/10"
+   },
+   "duck_while_walking": true,
+   "duck_while_walking_evidence": {
+    "trials": 11,
+    "tested": 10,
+    "no_fall": 10,
+    "mean_height_error": 0.0232,
+    "mean_pitch_error": 0.1363,
+    "mean_settle_time": null,
+    "settled": "0/10"
+   }
+  },
+  "slippery": {
+   "applies_to": "wet slab (friction 0.25)",
+   "stop_and_duck": true,
+   "stop_and_duck_evidence": {
+    "trials": 10,
+    "tested": 10,
+    "no_fall": 10,
+    "mean_height_error": 0.0061,
+    "mean_pitch_error": 0.0248,
+    "mean_settle_time": 0.74,
+    "settled": "10/10"
+   },
+   "duck_while_walking": true,
+   "duck_while_walking_evidence": {
+    "trials": 10,
+    "tested": 10,
+    "no_fall": 9,
+    "mean_height_error": 0.0279,
+    "mean_pitch_error": 0.1743,
+    "mean_settle_time": 2.52,
+    "settled": "1/10"
+   },
+   "note": "1 of 10 walking ducks ended in a fall shortly after rising (sideways drift while ducked). Allowed by the rule; walking postures here are limited (WALK_ENVELOPE in foresite/speed_planner.py)."
+  },
+  "debris": {
+   "applies_to": "debris zone",
+   "stop_and_duck": true,
+   "stop_and_duck_evidence": {
+    "trials": 10,
+    "tested": 10,
+    "no_fall": 10,
+    "mean_height_error": 0.0083,
+    "mean_pitch_error": 0.0356,
+    "mean_settle_time": 1.01,
+    "settled": "9/10"
+   },
+   "duck_while_walking": true,
+   "duck_while_walking_evidence": {
+    "trials": 10,
+    "tested": 10,
+    "no_fall": 9,
+    "mean_height_error": 0.0304,
+    "mean_pitch_error": 0.1498,
+    "mean_settle_time": null,
+    "settled": "0/10"
+   },
+   "note": "1 of 10 walking ducks ended in a fall shortly after rising (sideways drift while ducked). Allowed by the rule; walking postures here are limited (WALK_ENVELOPE in foresite/speed_planner.py)."
+  },
+  "ramp_slope": {
+   "applies_to": "the sloped part of a ramp",
+   "stop_and_duck": false,
+   "duck_while_walking": false,
+   "note": "Not tested, so not allowed."
+  },
+  "stair_steps": {
+   "applies_to": "on the steps of a stair",
+   "stop_and_duck": false,
+   "duck_while_walking": false,
+   "note": "Not tested, so not allowed."
+  }
+ }
+}

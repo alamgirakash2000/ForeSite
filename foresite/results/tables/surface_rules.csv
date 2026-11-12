@@ -1,0 +1,16 @@
+surface,mode,trials,trials_without_fall,height_error_cm,pitch_error_deg,pitch_reached_deg
+Flat deck,stance,10,10,0.8,1.3,16.0
+Flat deck,walking,10,10,2.8,8.6,8.6
+Flat deck,control,10,10,1.8,1.1,1.0
+Ramp,stance,10,10,0.5,1.7,17.8
+Ramp,walking,10,10,2.6,8.2,9.0
+Ramp,control,10,10,1.5,1.7,1.6
+Stairs,stance,11,10,0.5,1.7,17.8
+Stairs,walking,11,10,2.3,7.8,9.4
+Stairs,control,11,10,0.4,2.4,2.4
+Wet slab,stance,10,10,0.6,1.4,16.6
+Wet slab,walking,10,9,2.8,10.0,7.2
+Wet slab,control,10,10,1.6,1.4,1.3
+Debris,stance,10,10,0.8,2.0,16.2
+Debris,walking,10,9,3.0,8.6,8.6
+Debris,control,10,10,1.7,1.7,1.5
