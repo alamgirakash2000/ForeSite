@@ -16,3 +16,6 @@ __pycache__/
 *.mp4
 *.webm
 MUJOCO_LOG.TXT
+
+# The project page (GitHub Pages serves docs/): its clips are small and belong in git
+!docs/**/*.webm
