@@ -4,21 +4,32 @@
   <img src="foresite/results/figures/fig04_framework.png" alt="The ForeSite framework" width="100%">
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Paper-coming%20soon-8A939D?style=for-the-badge&labelColor=161A1F" alt="Paper: coming soon">
+  &nbsp;
+  <a href="https://foresite2027.github.io/"><img src="https://img.shields.io/badge/Website-project%20page-FFC61A?style=for-the-badge&labelColor=161A1F" alt="Website: project page"></a>
+</p>
+<!-- When the paper is out: wrap the first badge in <a href="PAPER_LINK">...</a> and change "coming%20soon" to the journal name. -->
+
 ## Abstract
 
 On construction sites, a humanoid carrying materials may need to duck beneath an
-obstruction, wait for a worker, or adjust its movement around equipment.
-ForeSite adds a planner to a perceptive walking policy to select walking speed
-and body posture using postures tested during loaded walking. We evaluate a
-Unitree G1 robot carrying a 4.1 kg box in simulation with known hazard
-trajectories. Across 120 encounters involving a crane load, a worker carrying a
+obstruction, wait for a worker, or adjust its movement around equipment. We
+present ForeSite, a predictive planner that selects walking speed and body
+posture for a perceptive walking policy from predicted hazard motion and
+postures measured during loaded walking. We evaluate it on a Unitree G1 robot
+carrying a 4.1 kg box in simulation, with known hazard trajectories. The robot
+clears 176 of 180 passes under and beside fixed hazards by squatting, bending
+and twisting. Across 120 encounters involving a crane load, a worker carrying a
 pipe, and an excavator arm, ForeSite records 4 hits, compared with 17 for
 stop-and-wait and 83 without avoidance. However, it falls in 5 of 200 runs,
 compared with 1 without avoidance. In separate contact simulations, harmful
-outcomes occur in 3 of 80 runs, compared with 9 for stop-and-wait and 31 without
-avoidance. Waiting outside hazard zones prevents hits but increases travel time.
-We also introduce a full-scale simulated construction-site testbed with 15
-hazards for evaluating humanoid material transport.
+outcomes occur in 3 of 80 runs, compared with 9 for stop-and-wait (p = 0.07) and
+31 without avoidance. Waiting outside hazard zones prevents hits from these
+three moving hazards but increases travel time. We also introduce a full-scale
+simulated construction-site testbed with a 44 m route, varied terrain, and 15
+hazards. The testbed, code, and evaluations are available at our website:
+<https://foresite2027.github.io>.
 
 ![A humanoid carries a 4.1 kg box through a building under construction](foresite/results/figures/fig01_teaser.png)
 
@@ -121,7 +132,7 @@ their run times.
 @article{hossain2026foresite,
   title   = {ForeSite: Adaptive Whole-Body Struck-By Hazard Avoidance for Humanoid Material Transport on
              Construction Sites},
-  author  = {Hossain, Alamgir and Li, Shuai},
+  author  = {Hossain, Alamgir and Li, Weizi and Tan, Jindong and Li, Shuai},
   year    = {2026}
 }
 ```
